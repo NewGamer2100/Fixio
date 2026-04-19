@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+  <defs>
+    <style>
+      .bg { fill: #f4f6f8; }
+      .panel { fill: #ffffff; stroke: #cfd6dd; stroke-width: 2; }
+      .title { font: 700 24px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #1f2937; }
+      .tab { font: 600 16px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+      .label { font: 600 14px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #334155; }
+      .text { font: 400 13px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #475569; }
+      .btn { fill: #2563eb; }
+      .btnText { font: 700 14px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: white; }
+      .chip { fill: #e2e8f0; stroke: #cbd5e1; stroke-width: 1; }
+      .activeTab { fill: #dbeafe; stroke: #93c5fd; stroke-width: 1; }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1400" height="900"/>
+  <rect class="panel" x="60" y="40" rx="18" ry="18" width="1280" height="820"/>
+
+  <text class="title" x="95" y="85">Fixio - Vista de interfaz (SwiftUI iOS/macOS)</text>
+
+  <rect class="activeTab" x="90" y="110" rx="10" ry="10" width="140" height="40"/>
+  <text class="tab" x="125" y="136" fill="#1d4ed8">Convertir</text>
+
+  <rect class="chip" x="240" y="110" rx="10" ry="10" width="140" height="40"/>
+  <text class="tab" x="275" y="136" fill="#334155">Comprimir</text>
+
+  <rect class="chip" x="390" y="110" rx="10" ry="10" width="140" height="40"/>
+  <text class="tab" x="434" y="136" fill="#334155">Código</text>
+
+  <rect class="chip" x="540" y="110" rx="10" ry="10" width="160" height="40"/>
+  <text class="tab" x="586" y="136" fill="#334155">Web Solve</text>
+
+  <!-- Main content column -->
+  <rect class="panel" x="90" y="170" rx="14" ry="14" width="760" height="650"/>
+  <text class="title" x="120" y="215">Conversión de formato</text>
+
+  <text class="label" x="120" y="255">Archivo seleccionado</text>
+  <rect class="chip" x="120" y="270" rx="8" ry="8" width="580" height="44"/>
+  <text class="text" x="138" y="298">no_file_selected.pdf</text>
+  <rect class="chip" x="710" y="270" rx="8" ry="8" width="110" height="44"/>
+  <text class="label" x="730" y="298">Elegir</text>
+
+  <text class="label" x="120" y="345">Formato destino</text>
+  <rect class="chip" x="120" y="360" rx="8" ry="8" width="100" height="38"/>
+  <text class="text" x="154" y="384">PDF</text>
+  <rect class="activeTab" x="228" y="360" rx="8" ry="8" width="100" height="38"/>
+  <text class="text" x="263" y="384" fill="#1d4ed8">JPG</text>
+  <rect class="chip" x="336" y="360" rx="8" ry="8" width="100" height="38"/>
+  <text class="text" x="371" y="384">PNG</text>
+  <rect class="chip" x="444" y="360" rx="8" ry="8" width="120" height="38"/>
+  <text class="text" x="475" y="384">MARKDOWN</text>
+
+  <rect class="btn" x="120" y="425" rx="10" ry="10" width="160" height="46"/>
+  <text class="btnText" x="170" y="454">Convertir</text>
+
+  <text class="label" x="120" y="515">Estado</text>
+  <rect class="chip" x="120" y="530" rx="8" ry="8" width="700" height="58"/>
+  <text class="text" x="138" y="565">Archivo convertido: /Users/you/Documents/no_file_selected.jpg</text>
+
+  <text class="label" x="120" y="630">Historial reciente</text>
+  <rect class="chip" x="120" y="645" rx="8" ry="8" width="700" height="155"/>
+  <text class="text" x="138" y="675">• report_q1.pdf -> report_q1.jpg</text>
+  <text class="text" x="138" y="705">• screenshot.heic -> screenshot.png</text>
+  <text class="text" x="138" y="735">• notes.txt -> notes.markdown</text>
+
+  <!-- Right panel -->
+  <rect class="panel" x="870" y="170" rx="14" ry="14" width="440" height="650"/>
+  <text class="title" x="900" y="215">Modo Asistente</text>
+  <text class="text" x="900" y="245">“Haz todo lo posible” para errores/snippets.</text>
+
+  <text class="label" x="900" y="285">Entrada (error/código)</text>
+  <rect class="chip" x="900" y="300" rx="8" ry="8" width="380" height="140"/>
+  <text class="text" x="915" y="330">Type 'Foo' has no member 'bar' ...</text>
+
+  <rect class="btn" x="900" y="460" rx="10" ry="10" width="200" height="44"/>
+  <text class="btnText" x="945" y="488">Analizar y buscar</text>
+
+  <text class="label" x="900" y="535">Fuentes sugeridas</text>
+  <rect class="chip" x="900" y="550" rx="8" ry="8" width="380" height="240"/>
+  <text class="text" x="915" y="580">1) Stack Overflow</text>
+  <text class="text" x="915" y="610">2) GitHub Issues</text>
+  <text class="text" x="915" y="640">3) Apple Developer Docs</text>
+  <text class="text" x="915" y="680">+ resumen de plan y patch sugerido</text>
+</svg>

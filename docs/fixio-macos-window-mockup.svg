@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="920" viewBox="0 0 1440 920">
+  <defs>
+    <style>
+      .desktop { fill: #dbe7f5; }
+      .window { fill: #f8fafc; stroke: #b6c2d1; stroke-width: 2; }
+      .toolbar { fill: #eef2f7; }
+      .sidebar { fill: #f1f5f9; stroke: #d5dde7; stroke-width: 1; }
+      .content { fill: #ffffff; stroke: #d5dde7; stroke-width: 1; }
+      .textTitle { font: 700 24px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #1f2937; }
+      .textH2 { font: 700 18px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #1f2937; }
+      .text { font: 400 13px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #334155; }
+      .textMuted { font: 400 12px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #64748b; }
+      .pill { fill: #e2e8f0; stroke: #cbd5e1; stroke-width: 1; }
+      .pillActive { fill: #dbeafe; stroke: #93c5fd; stroke-width: 1; }
+      .button { fill: #2563eb; }
+      .buttonText { font: 700 13px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #ffffff; }
+      .trafficRed { fill: #ff5f57; }
+      .trafficYellow { fill: #febc2e; }
+      .trafficGreen { fill: #28c840; }
+    </style>
+  </defs>
+
+  <rect class="desktop" x="0" y="0" width="1440" height="920"/>
+
+  <!-- macOS window -->
+  <rect class="window" x="80" y="40" rx="14" ry="14" width="1280" height="840"/>
+  <rect class="toolbar" x="80" y="40" rx="14" ry="14" width="1280" height="62"/>
+  <circle class="trafficRed" cx="110" cy="72" r="8"/>
+  <circle class="trafficYellow" cx="136" cy="72" r="8"/>
+  <circle class="trafficGreen" cx="162" cy="72" r="8"/>
+  <text class="text" x="640" y="77" text-anchor="middle">Fixio — macOS</text>
+
+  <!-- Sidebar -->
+  <rect class="sidebar" x="80" y="102" width="270" height="778"/>
+  <text class="textH2" x="105" y="140">Módulos</text>
+
+  <rect class="pill" x="105" y="158" rx="10" ry="10" width="220" height="40"/>
+  <text class="text" x="130" y="183">↺ Convertir archivo</text>
+
+  <rect class="pill" x="105" y="208" rx="10" ry="10" width="220" height="40"/>
+  <text class="text" x="130" y="233">▣ Comprimir / Reducir</text>
+
+  <rect class="pill" x="105" y="258" rx="10" ry="10" width="220" height="40"/>
+  <text class="text" x="130" y="283">⌕ Búsqueda de código</text>
+
+  <rect class="pillActive" x="105" y="308" rx="10" ry="10" width="220" height="40"/>
+  <text class="text" x="130" y="333" fill="#1d4ed8">✨ Web Solve (activo)</text>
+
+  <text class="textH2" x="105" y="390">Historial</text>
+  <rect class="pill" x="105" y="408" rx="8" ry="8" width="220" height="176"/>
+  <text class="textMuted" x="120" y="435">report_q1.pdf → report_q1.jpg</text>
+  <text class="textMuted" x="120" y="462">meeting.mp4 → meeting.zip</text>
+  <text class="textMuted" x="120" y="489">error swiftui build #425</text>
+
+  <!-- Main content -->
+  <rect class="content" x="350" y="102" width="1010" height="778"/>
+  <text class="textTitle" x="385" y="150">Web Solve (macOS)</text>
+  <text class="textMuted" x="385" y="176">Pega un error o snippet y Fixio propone soluciones de web + plan de acción.</text>
+
+  <text class="text" x="385" y="220">Entrada de diagnóstico</text>
+  <rect class="pill" x="385" y="232" rx="8" ry="8" width="940" height="180"/>
+  <text class="textMuted" x="405" y="262">Type 'FooViewModel' has no member 'runAutoSolve' ...</text>
+  <text class="textMuted" x="405" y="286">Xcode 17.0 / Swift 6.2 / macOS target</text>
+
+  <rect class="button" x="385" y="428" rx="10" ry="10" width="220" height="42"/>
+  <text class="buttonText" x="452" y="454">Analizar y buscar</text>
+
+  <text class="text" x="385" y="510">Plan sugerido</text>
+  <rect class="pill" x="385" y="522" rx="8" ry="8" width="450" height="318"/>
+  <text class="textMuted" x="405" y="552">1) Inferir lenguaje y módulo</text>
+  <text class="textMuted" x="405" y="578">2) Buscar docs oficiales + issues</text>
+  <text class="textMuted" x="405" y="604">3) Comparar soluciones por seguridad</text>
+  <text class="textMuted" x="405" y="630">4) Proponer patch mínimo</text>
+  <text class="textMuted" x="405" y="656">5) Confirmar antes de aplicar</text>
+
+  <text class="text" x="860" y="510">Fuentes web</text>
+  <rect class="pill" x="860" y="522" rx="8" ry="8" width="465" height="318"/>
+  <text class="textMuted" x="880" y="552">• Stack Overflow (coincidencias similares)</text>
+  <text class="textMuted" x="880" y="578">• GitHub Issues (fixes reales)</text>
+  <text class="textMuted" x="880" y="604">• Apple Developer Docs (API oficial)</text>
+  <text class="textMuted" x="880" y="640">Estado: Plan generado + 3 fuentes</text>
+</svg>
